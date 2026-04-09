@@ -1,0 +1,225 @@
+{
+  "event": {
+    "name": "Halloween Horror Nights 35",
+    "tagline": "Infernal Carnival of Nightmares",
+    "location": "Universal Studios Florida",
+    "openingDate": "2026-08-28",
+    "openingTimeISO": "2026-08-28T22:30:00Z",
+    "closingDate": "2026-11-01",
+    "closingTimeISO": "2026-11-02T08:00:00Z",
+    "hours": "6:30 PM – 2:00 AM",
+    "totalNights": 48,
+    "totalHouses": 10,
+    "ticketUrl": "https://www.universalorlando.com/hhn/en/us"
+  },
+  "icons": [
+    { "name": "Jack the Clown", "returning": true },
+    { "name": "Dr. Oddfellow", "returning": true }
+  ],
+  "tickets": [
+    {
+      "id": "single",
+      "name": "Single Night",
+      "priceDisplay": "$88 – $130",
+      "per": "per person · varies by date",
+      "tag": null,
+      "featured": false,
+      "description": "General admission for one select event night. Price scales with demand — dates closest to Halloween carry the highest price.",
+      "features": [
+        "Access to all 10 haunted houses",
+        "All scare zones & live entertainment",
+        "Select park attractions open",
+        "Available for all 48 event nights"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us"
+    },
+    {
+      "id": "scream-early",
+      "name": "Scream Early",
+      "priceDisplay": "From $70",
+      "per": "per person · add-on",
+      "tag": "New for 2026",
+      "featured": false,
+      "description": "Get in at 2 PM on event nights and experience haunted houses while the sun is still up — before the crowds arrive.",
+      "features": [
+        "Entry from 2:00 PM on event nights",
+        "Access to at least 3 haunted houses",
+        "Daytime park attractions included",
+        "Best value early-access option"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us/extras"
+    },
+    {
+      "id": "express",
+      "name": "Universal Express",
+      "priceDisplay": "From $170",
+      "per": "per person · add-on",
+      "tag": "Recommended",
+      "featured": true,
+      "description": "Skip the regular standby lines and dramatically cut your wait times across haunted houses and attractions.",
+      "features": [
+        "Express access to all 10 haunted houses",
+        "Priority queues at select attractions",
+        "Saves 2–4+ hours on busy nights",
+        "Add to any general admission ticket"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us/extras"
+    },
+    {
+      "id": "rip-tour",
+      "name": "R.I.P. Tour",
+      "priceDisplay": "From $400",
+      "per": "per person · guided",
+      "tag": "VIP",
+      "featured": false,
+      "description": "The ultimate VIP experience — guided by a knowledgeable team member with priority access and included F&B.",
+      "features": [
+        "Expert-guided group tour",
+        "Priority front-of-line house access",
+        "Select food & beverages included",
+        "Private tours available (up to 10 guests)",
+        "Exclusive merchandise included"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us/extras"
+    },
+    {
+      "id": "premium-scream",
+      "name": "Premium Scream Night",
+      "priceDisplay": "From $400",
+      "per": "per person · 2 dates only",
+      "tag": "Limited Dates",
+      "featured": false,
+      "description": "Two exclusive limited-capacity event nights. Shorter waits, all-you-care-to-enjoy food & beverages, and parking included.",
+      "features": [
+        "Aug 27 & Oct 19 only",
+        "Significantly reduced capacity",
+        "All-you-care-to-enjoy food & beverages",
+        "Early haunted house access",
+        "Parking included"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us/extras"
+    },
+    {
+      "id": "unmasking",
+      "name": "Unmasking the Horror",
+      "priceDisplay": "From $99.99",
+      "per": "per person · daytime",
+      "tag": "Daytime",
+      "featured": false,
+      "description": "A lights-on, daytime behind-the-scenes tour inside the haunted houses before the event opens. No scare actors.",
+      "features": [
+        "Lights-on access inside all houses",
+        "See sets, props & creature FX up close",
+        "Learn the secrets of HHN's designers",
+        "Runs before 6:30 PM event hours",
+        "Perfect for design & horror fans"
+      ],
+      "url": "https://www.universalorlando.com/hhn/en/us/extras"
+    }
+  ],
+  "houses": [
+    {
+      "id": 1,
+      "name": "Jack & Oddfellow: Chaos & Control",
+      "description": "Discover the unsettling origins of Jack the Clown and Dr. Oddfellow's undying rivalry, then enter the wickedly twisted Oddverse — where chaos and control collide for the first time.",
+      "type": "Original",
+      "icons": ["Jack the Clown", "Dr. Oddfellow"],
+      "announced": true,
+      "announceDate": "2026-03-21"
+    },
+    { "id": 2,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 3,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 4,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 5,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 6,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 7,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 8,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 9,  "name": "TBA", "type": "TBA", "announced": false },
+    { "id": 10, "name": "TBA", "type": "TBA", "announced": false }
+  ],
+  "eventNights": {
+    "confirmed": [
+      "2026-08-27",
+      "2026-08-28",
+      "2026-10-19",
+      "2026-11-01"
+    ],
+    "estimated": [
+      "2026-08-29", "2026-08-30",
+      "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06",
+      "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13",
+      "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20",
+      "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27",
+      "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04",
+      "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11",
+      "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18",
+      "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25",
+      "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31"
+    ],
+    "note": "Confirmed: Aug 27, Aug 28, Oct 19, Nov 1. All other dates estimated from typical HHN pattern (Thu–Sun in Aug/Sep; Wed–Sun in Oct). Official full schedule at universalorlando.com."
+  },
+  "keyDates": [
+    {
+      "date": "2026-08-27",
+      "label": "Premium Scream Night I",
+      "description": "First exclusive limited-capacity Premium Scream Night — reduced attendance, all-you-care-to-enjoy food & beverages, and parking included.",
+      "type": "premium"
+    },
+    {
+      "date": "2026-08-28",
+      "label": "Opening Night",
+      "description": "The Infernal Carnival of Nightmares begins — the earliest opening night in HHN's 35-year history. Jack and Oddfellow unite.",
+      "type": "opening"
+    },
+    {
+      "date": "2026-10-19",
+      "label": "Premium Scream Night II",
+      "description": "Second exclusive Premium Scream Night. Limited capacity, shorter waits, and all-you-care-to-enjoy food & beverages.",
+      "type": "premium"
+    },
+    {
+      "date": "2026-10-31",
+      "label": "Halloween Night",
+      "description": "All Hallows' Eve — the night it was all built for. Peak demand; book early.",
+      "type": "halloween"
+    },
+    {
+      "date": "2026-11-01",
+      "label": "Closing Night",
+      "description": "The final night of Halloween Horror Nights 35. The Infernal Carnival closes its gates for another year.",
+      "type": "closing"
+    }
+  ],
+  "announcements": [
+    {
+      "id": 3,
+      "date": "2026-03-26",
+      "type": "official",
+      "typeLabel": "Official Announcement",
+      "title": "Official Theme, Dates & Tickets Revealed",
+      "body": "Universal Orlando officially unveiled Halloween Horror Nights 35, themed \"Infernal Carnival of Nightmares.\" For the first time in the event's history, iconic characters Jack the Clown and Dr. Oddfellow will join forces across 10 all-new haunted houses. The event runs August 28 – November 1, 2026 — the earliest opening in HHN history — across 48 select nights. Single-night tickets start at $88.",
+      "source": "Universal Orlando / NBCUniversal Media",
+      "url": "https://blog.discoveruniversal.com/events/universal-halloween-horror-nights-35-everything-coming-to-hhn-at-universal-orlando-resort/"
+    },
+    {
+      "id": 2,
+      "date": "2026-03-21",
+      "type": "house",
+      "typeLabel": "House Reveal",
+      "title": "First House Announced: Jack & Oddfellow: Chaos & Control",
+      "body": "The first of 10 haunted houses has been revealed: \"Jack & Oddfellow: Chaos & Control.\" Guests will uncover the unsettling origins of Jack the Clown and Dr. Oddfellow's undying rivalry before entering the wickedly twisted Oddverse — where the two icons pit chaos against control for the very first time.",
+      "source": "Universal Orlando Official",
+      "url": "https://blog.discoveruniversal.com/events/universal-halloween-horror-nights-35-everything-coming-to-hhn-at-universal-orlando-resort/"
+    },
+    {
+      "id": 1,
+      "date": "2026-01-01",
+      "type": "dates",
+      "typeLabel": "Dates Announced",
+      "title": "HHN35 Dates Set: Record-Breaking August 28 Start",
+      "body": "Universal Orlando confirmed dates for Halloween Horror Nights 35 — opening August 28 and running through November 1, 2026. The August 28 start is the earliest in the event's 35-year history. The event will run for 48 select nights total.",
+      "source": "Inside Universal",
+      "url": "https://www.insideuniversal.net/2026/01/dates-announced-for-halloween-horror-nights-35-at-universal-orlando/"
+    }
+  ]
+}
