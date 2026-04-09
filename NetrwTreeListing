@@ -1,0 +1,13 @@
+../
+repos/
+| claude-howto/
+| things/
+| | .claude/
+| | .git/
+| | .github/
+| | docs/
+| | .env.example
+| | .gitignore
+| | CLAUDE.md
+| | main.py
+| | pyproject.toml
